@@ -4,7 +4,7 @@ body {
   font-weight: 400;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: safe center;
   background-color: rgb(236, 233, 222);
   color: #222;
   min-height: 100vh;
@@ -14,6 +14,7 @@ body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+   /* outline: 1px solid red; */
 
 }
 
@@ -28,6 +29,8 @@ main {
   /* justify-content: center; */
   align-items: center;
   flex-direction: column;
+  width: 100%;
+  max-width: 100%;
 }
 
 header {
@@ -68,6 +71,7 @@ button:active {
    padding: 2rem;
    /* background-color: beige; */
    /* margin: 2rem; */
+   max-width: 100%;
 }
 
 #search-weather {
@@ -106,15 +110,14 @@ button:active {
 }
 
 .weather-output {
-  /* max-width: 350px; */
+  /* max-width: 400px; */
   display: flex;
   flex-direction: row;
   padding: clamp(1rem, 10vw, 2rem);
   background-color: white;
   gap: 2rem;
   flex-wrap: wrap;
-  margin: 1rem;
-
+  width: 100%;
 }
 
 .current-time {
@@ -190,6 +193,8 @@ button:active {
 
 .weather-gif {
   object-fit: fill;
+  max-width: 300px;
+  width: 100%;
 }
 
 
@@ -217,10 +222,14 @@ footer {
   .header-text {
     text-align: center;
     /* font-size: 2rem; */
-    padding: 1rem;
+    /* padding: 1rem; */
   }
 
   #weather-form {
     padding: 1rem;
+  }
+
+  .weather-output{
+    max-width: 350px;
   }
 }
